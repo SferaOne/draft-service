@@ -1,0 +1,9 @@
+server:
+  port: 8093
+spring:
+  datasource:
+    url: "${DRAFT_DB_URL:jdbc:postgresql://172.18.0.1:7678/policy_v4_wm}"
+    username: "${DRAFT_DB_USER:postgres}"
+    password: "${DRAFT_DB_PASSWORD:postgres}"
+  flyway:
+    enabled: false
